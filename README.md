@@ -2,6 +2,9 @@
 
 # svg2png-cli
 
+> [!WARNING]
+> **Abandoned.** svg2png-cli is replaced by **[svg2png-rust](https://github.com/jeffersongoncalves/svg2png-rust)**: the same `svg2png` command, arguments and defaults as one native binary, no Python needed. Install it with `scoop bucket add svg2png-rust https://github.com/jeffersongoncalves/svg2png-rust` then `scoop install svg2png-rust`, or download it from its [releases](https://github.com/jeffersongoncalves/svg2png-rust/releases). Run `pip uninstall svg2png-cli` first so the two `svg2png` commands don't clash. This repository is archived and gets no more updates.
+
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/jeffersongoncalves)
 
 [![PyPI](https://img.shields.io/pypi/v/svg2png-cli)](https://pypi.org/project/svg2png-cli/)
